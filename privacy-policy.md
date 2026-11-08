@@ -5,8 +5,7 @@ lang: it
 
 # Privacy policy di Tindroom
 
-*Ultimo aggiornamento: 22 ottobre 2026 · Versione 9*
-
+*Ultimo aggiornamento: 8 novembre 2026 · Versione 10*
 
 ## 1. Chi tratta i tuoi dati
 
@@ -47,7 +46,7 @@ Li proteggiamo così: le connessioni tra l’app e i server sono cifrate (HTTPS)
 
 Le mappe e le ricerche geografiche usano OpenStreetMap, Nominatim, Photon (Komoot) e Overpass. Questi servizi ricevono l’indirizzo IP e i dati necessari alla richiesta (nomi dei luoghi, coordinate o area della mappa). Non inviamo loro email, password o chat.
 
-Le email di servizio, come la conferma dell’indirizzo e il codice per recuperare la password, partono tramite il fornitore di posta del servizio di autenticazione, che riceve il tuo indirizzo email e il testo del messaggio. Per garantirne la consegna il fornitore registra anche se l’email viene aperta e se ne tocchi i collegamenti, e mostra nel tuo programma di posta la voce «Annulla iscrizione»: se la usi non ricevi più conferme e codici, finché non lo chiedi all’assistenza.
+Le email di servizio, come la conferma dell’indirizzo, il codice per recuperare la password e l’eventuale avviso di chiusura del servizio, partono tramite il fornitore di posta del servizio di autenticazione, che riceve il tuo indirizzo email e il testo del messaggio. Per garantirne la consegna il fornitore registra anche se l’email viene aperta e se ne tocchi i collegamenti, e mostra nel tuo programma di posta la voce «Annulla iscrizione»: se la usi non ricevi più conferme e codici, finché non lo chiedi all’assistenza.
 
 Le notifiche, se le consenti, partono tramite il servizio di notifiche di Expo (expo.dev) e Firebase Cloud Messaging di Google, che le recapitano al tuo telefono e possono trattarle anche fuori dall’Unione Europea, con le garanzie previste dal GDPR. Ricevono l’indirizzo del telefono e il testo della notifica, che contiene al massimo un nome e il titolo di un’offerta: mai il testo dei messaggi. Puoi spegnerle quando vuoi dalle impostazioni del telefono, anche solo per «Interessi» tenendo «Match e messaggi».
 
@@ -70,6 +69,8 @@ L’indirizzo del telefono per le notifiche si cancella quando esci dall’accou
 I rapporti degli errori si cancellano da soli dopo al massimo 90 giorni.
 
 Anche le pratiche private, le relative anagrafiche, gli allegati e lo storico gestiti dall'account vengono eliminati al completamento della cancellazione. Se la rimozione degli allegati non riesce, l'eliminazione resta da completare e l'app te lo chiede. Le copie scaricate o trasmesse fuori da Tindroom non possono essere rimosse dall'app. I dati che un altro titolare ha inserito nella propria pratica non vengono cancellati eliminando il tuo account: per esercitare i tuoi diritti puoi contattare il titolare della pratica o l'assistenza.
+
+Se Tindroom chiude, te lo comunichiamo almeno 30 giorni prima, nell’app e all’indirizzo email del tuo account. Fino alla data di chiusura puoi continuare a usare l’app e scaricare i documenti delle pratiche che vuoi conservare; da quella data cancelliamo tutti i dati: account, profili, foto, offerte, ricerche, match, messaggi, recensioni, segnalazioni e pratiche con i loro documenti.
 
 ## 7. I tuoi diritti
 

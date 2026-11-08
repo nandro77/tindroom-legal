@@ -5,8 +5,7 @@ lang: it
 
 # Termini di utilizzo di Tindroom
 
-*Ultimo aggiornamento: 13 ottobre 2026 · Versione 3*
-
+*Ultimo aggiornamento: 8 novembre 2026 · Versione 4*
 
 ## 1. Cos'è Tindroom
 
@@ -55,9 +54,11 @@ Usa le funzioni di segnalazione e blocco se qualcuno si comporta in modo scorret
 
 Tindroom è fornita "così com'è", senza garanzia che troverai casa, inquilini o acquirenti. Non rispondiamo della veridicità dei contenuti pubblicati dagli utenti né degli accordi presi tra utenti. Nei limiti di legge, la responsabilità dello sviluppatore è esclusa per danni indiretti derivanti dall'uso dell'app.
 
-## 9. Chiusura dell'account
+## 9. Chiusura dell'account e del servizio
 
 Puoi eliminare il tuo account quando vuoi da Impostazioni → Elimina account. Possiamo sospendere o chiudere account che violano questi termini o la legge.
+
+Possiamo chiudere Tindroom. In quel caso te lo comunichiamo almeno 30 giorni prima, nell’app e all’indirizzo email del tuo account. Fino alla data di chiusura puoi usare l’app come sempre e scaricare i documenti delle pratiche che vuoi conservare; da quella data il servizio termina e tutti i dati vengono cancellati, come spiega la privacy policy.
 
 ## 10. Modifiche e legge applicabile
 
