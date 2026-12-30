@@ -5,7 +5,7 @@ lang: it
 
 # Privacy policy di Tindroom
 
-*Ultimo aggiornamento: 30 dicembre 2026 · Versione 11*
+*Ultimo aggiornamento: 30 dicembre 2026 · Versione 12*
 
 ## 1. Chi tratta i tuoi dati
 
@@ -48,6 +48,8 @@ Li proteggiamo così: le connessioni tra l’app e i server sono cifrate (HTTPS)
 Le mappe e le ricerche geografiche usano OpenStreetMap, Nominatim, Photon (Komoot) e Overpass. Questi servizi ricevono l’indirizzo IP e i dati necessari alla richiesta (nomi dei luoghi, coordinate o area della mappa). Non inviamo loro email, password o chat.
 
 Le email di servizio, come la conferma dell’indirizzo, il codice per recuperare la password e l’eventuale avviso di chiusura del servizio, partono tramite il fornitore di posta del servizio di autenticazione, che riceve il tuo indirizzo email e il testo del messaggio. Per garantirne la consegna il fornitore registra anche se l’email viene aperta e se ne tocchi i collegamenti, e mostra nel tuo programma di posta la voce «Annulla iscrizione»: se la usi non ricevi più conferme e codici, finché non lo chiedi all’assistenza.
+
+All’iscrizione, all’accesso e al recupero della password può aprirsi un controllo contro i programmi automatici, fornito da Cloudflare (Turnstile). Cloudflare riceve il tuo indirizzo IP e dati tecnici sul dispositivo e sul browser, non la tua email né la tua password. Li usa per conto nostro per distinguere una persona da un programma e, come titolare autonomo, per migliorare questo riconoscimento; può trattarli anche fuori dall’Unione Europea, con le garanzie previste dal GDPR (cloudflare.com/turnstile-privacy-policy).
 
 Le notifiche, se le consenti, partono tramite il servizio di notifiche di Expo (expo.dev) e Firebase Cloud Messaging di Google, che le recapitano al tuo telefono e possono trattarle anche fuori dall’Unione Europea, con le garanzie previste dal GDPR. Ricevono l’indirizzo del telefono e il testo della notifica, che contiene al massimo un nome e il titolo di un’offerta: mai il testo dei messaggi. Puoi spegnerle quando vuoi dalle impostazioni del telefono, anche solo per «Interessi» tenendo «Match e messaggi».
 
