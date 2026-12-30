@@ -5,7 +5,7 @@ lang: it
 
 # Privacy policy di Tindroom
 
-*Ultimo aggiornamento: 8 novembre 2026 · Versione 10*
+*Ultimo aggiornamento: 30 dicembre 2026 · Versione 11*
 
 ## 1. Chi tratta i tuoi dati
 
@@ -21,6 +21,7 @@ Il titolare del trattamento è Marco Nardone, sviluppatore di Tindroom, contatta
 - **Attività nell'app**: "mi interessa/no grazie", match, messaggi delle chat, recensioni, segnalazioni e blocchi.
 - **Consensi e dichiarazioni**: data e ora di accettazione di Termini e Privacy policy, della dichiarazione di essere un privato e, per le offerte, del titolo dichiarato sull'immobile.
 - **Sicurezza**: se abilitato su Android, esito di Google Play Integrity sull’integrità dell’app e del dispositivo, associato all’account per prevenire abusi.
+- **Iscrizione**: quando crei l’account, un’impronta della connessione da cui ti iscrivi: un codice cifrato, non l’indirizzo IP in chiaro e non collegato al tuo account. Serve solo a fermare chi crea molti account falsi.
 - **Notifiche**: se le consenti, l’indirizzo con cui il servizio di notifiche raggiunge il tuo telefono e le notifiche in attesa di essere inviate (a chi vanno, da chi parte l’azione e un breve testo come «Elena ti ha scritto»).
 - **Rapporti degli errori**: se l’app si chiude per un errore o una schermata non si apre, un rapporto tecnico: il tipo di errore e il punto del codice in cui è avvenuto, il modello del telefono, le versioni del sistema e dell’app, e le schermate aperte e le richieste ai server appena prima, senza il loro contenuto. Non contiene il tuo nome, la tua email, i tuoi messaggi né altro che inserisci.
 - **Pratiche amministrative facoltative**: dati anagrafici, cittadinanza, estremi e copie dei documenti, dati dell'immobile e del rapporto, ricevute, protocolli e storico delle operazioni inseriti dal titolare della pratica per gestire la comunicazione art. 7. Inserisci solo dati necessari e informa le persone interessate del trattamento.
@@ -65,6 +66,8 @@ Finché il tuo account esiste. Se elimini l'account (Impostazioni → Elimina ac
 Foto e documenti rimasti senza collegamento vengono eliminati automaticamente: quelli caricati e mai salvati dopo 24 ore, quelli tolti da un profilo, da un'offerta o da una pratica al più presto.
 
 L’indirizzo del telefono per le notifiche si cancella quando esci dall’account su quel telefono, quando elimini l’account o quando il servizio di notifiche lo segnala come non più valido. Le notifiche, inviate o no, si cancellano dopo 30 giorni.
+
+L’impronta della connessione da cui ti iscrivi si cancella dopo circa un giorno.
 
 I rapporti degli errori si cancellano da soli dopo al massimo 90 giorni.
 
